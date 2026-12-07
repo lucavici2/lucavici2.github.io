@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photography · Luca Vicisano</title>
+<meta name="description" content="Photography by Luca Vicisano.">
+<style>
+  :root {
+    --text: #1b1b1b;
+    --muted: #5f5f5f;
+    --rule: #d6d6d6;
+    --link: #0645ad;
+    --visited: #0b0080;
+    --bg: #ffffff;
+    --box: #f8f9fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #e4e4e4;
+      --muted: #a0a0a0;
+      --rule: #3a3a3a;
+      --link: #8ab4f8;
+      --visited: #b39ddb;
+      --bg: #141414;
+      --box: #1c1c1c;
+    }
+  }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 Georgia, "Times New Roman", serif;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2.5rem 1rem 4rem;
+  }
+  h1 {
+    font-weight: normal;
+    font-size: 2rem;
+    margin: 0 0 .25rem;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: .3rem;
+  }
+  h2 {
+    font-weight: normal;
+    font-size: 1.35rem;
+    margin: 2.2rem 0 .6rem;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: .2rem;
+  }
+  p { margin: .6rem 0; }
+  a { color: var(--link); text-decoration: none; }
+  a:visited { color: var(--visited); }
+  a:hover { text-decoration: underline; }
+  .tagline { color: var(--muted); margin: 0 0 1.2rem; font-style: italic; }
+  .contact { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: .88rem; }
+  .contact a + a::before { content: "·"; color: var(--muted); margin: 0 .5em; }
+  ol, ul { padding-left: 1.3rem; margin: .4rem 0; }
+  li { margin: 0 0 .85rem; }
+  .meta {
+    display: block;
+    color: var(--muted);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: .8rem;
+    letter-spacing: .01em;
+  }
+  .role { display: block; margin-top: .15rem; }
+  .role b { font-weight: 600; }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: .95rem;
+    margin: .4rem 0;
+  }
+  td, th { text-align: left; vertical-align: top; padding: .3rem .6rem .3rem 0; border-bottom: 1px solid var(--rule); }
+  th { font-weight: normal; color: var(--muted); font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: .8rem; }
+  td:first-child { white-space: nowrap; color: var(--muted); font-size: .85rem; padding-top: .4rem; }
+  .note {
+    background: var(--box);
+    border: 1px solid var(--rule);
+    padding: .6rem .8rem;
+    font-size: .92rem;
+    margin: 1rem 0;
+  }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .8rem; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  @media (max-width: 34rem) {
+    td:first-child { white-space: normal; }
+    h1 { font-size: 1.7rem; }
+  }
+  .gallery { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 1rem 0; }
+  .gallery figure { margin: 0; }
+  .gallery img { width: 100%; height: auto; display: block; background: var(--box); }
+  .gallery figcaption { color: var(--muted); font-size: .8rem; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; margin-top: .25rem; }
+  .locked .gallery { display: none; }
+  #gate { display: none; margin: 2rem 0; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: .9rem; }
+  .locked #gate { display: block; }
+  #gate input { font: inherit; padding: .35rem .5rem; border: 1px solid var(--rule); background: var(--bg); color: var(--text); }
+  #gate button { font: inherit; padding: .35rem .8rem; cursor: pointer; }
+  #gate .err { color: #b00020; margin-top: .5rem; min-height: 1.2em; }
+</style>
+<script>
+  if (sessionStorage.getItem('photo-ok') !== '1') document.documentElement.classList.add('locked');
+</script>
+</head>
+<body>
+<main>
+
+<h1>Selected Photography</h1>
+<p class="tagline"><a href="index.html">← Luca Vicisano</a></p>
+
+<form id="gate">
+  <label>Password: <input type="password" id="pw" autocomplete="off" autofocus></label>
+  <button type="submit">Enter</button>
+  <div class="err" id="err"></div>
+</form>
+
+<div class="gallery">
+  <figure>
+    <a href="https://stacksmagazine.org/issues/november-2026/flock/" target="_blank" rel="noopener"><img src="photos/flock-1.webp" alt="A masked person climbs a pole at night holding a Flock camera’s solar panel." loading="lazy"></a>
+    <figcaption>A masked man pulls the solar panel off a Flock Safety license plate reader near Sacramento, August 2026. · <a href="https://stacksmagazine.org/issues/november-2026/flock/" target="_blank" rel="noopener">Stacks Magazine</a></figcaption>
+  </figure>
+  <figure>
+    <a href="https://www.dailycal.org/news/city/transit/sold-out-bart-prom-gets-bay-area-moving/article_91292391-e1e9-4935-b9ee-0299653be2cb.html" target="_blank" rel="noopener"><img src="photos/bart-prom-1.jpg" alt="BART Prom attendees" loading="lazy"></a>
+    <figcaption>A bassist performs at BART Prom at Rockridge station in Oakland, June 2026. · <a href="https://www.dailycal.org/news/city/transit/sold-out-bart-prom-gets-bay-area-moving/article_91292391-e1e9-4935-b9ee-0299653be2cb.html" target="_blank" rel="noopener">The Daily Californian</a></figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/i5-gas-station.jpg" alt="Four friends climb a dry hillside above a gas station and palm trees, with farm fields stretching to the horizon." loading="lazy">
+    <figcaption>Friends climb a hill above a gas station along Interstate 5 in California’s Central Valley, 2025. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/manifbridge.jpeg" alt="Protesters at Paris manifestations, October 2026" loading="lazy">
+    <figcaption>Protesters hang banners from the Petite Ceinture railway bridge at Porte de Vincennes in Paris during a <i>manifestation</i>, October 2026. · Personal work</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/manifbridgefar.jpeg" alt="Protesters at Paris manifestations, October 2026" loading="lazy">
+    <figcaption>Protesters at Porte de Vincennes in Paris during a <i>manifestation</i>, October 2026. · Personal work</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/manifpolice.jpeg" alt="Police Nationale, riot-control at Paris manifestations, October 2026" loading="lazy">
+    <figcaption>Riot police from the Police Nationale stand by at Place de la Nation, just outside the <i>manifestation</i> in Paris, October 2026. · Personal work</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/barcelonaComunisme.jpeg" alt="Organització Comunista Revolucionària in Barcelona, September 2026, “JOIN THE FIGHT FOR COMMUNISM”" loading="lazy">
+    <figcaption>Posters for the Organització Comunista Revolucionària, reading “Join the fight for communism” in Catalan, cover a utility door in Barcelona, September 2026. · Personal work</figcaption>
+  </figure>
+  <figure>
+    <a href="https://stacksmagazine.org/issues/november-2026/flock/" target="_blank" rel="noopener"><img src="photos/flock-2.webp" alt="A destroyed Flock camera lies on gravel with a small American flag planted beside it." loading="lazy"></a>
+    <figcaption>A Flock Safety camera, torn from its pole, sits in gravel with a small American flag planted in its mount near Sacramento, August 2026. · <a href="https://stacksmagazine.org/issues/november-2026/flock/" target="_blank" rel="noopener">Stacks Magazine</a></figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/flockpole2.jpg" alt="Flock camera on a pole" loading="lazy">
+    <figcaption>A masked man clings to a pole with a Flock Safety camera’s solar panel near Sacramento, August 2026. · Unpublished, Stacks Magazine assignment</figcaption>
+  </figure>
+  <figure>
+    <a href="https://stacksmagazine.org/issues/november-2026/flock/" target="_blank" rel="noopener"><img src="photos/flock-3.webp" alt="Two people climb a pole at night toward a Flock camera." loading="lazy"></a>
+    <figcaption>One person boosts another up a pole toward a Flock Safety camera near Sacramento, August 2026. · <a href="https://stacksmagazine.org/issues/november-2026/flock/" target="_blank" rel="noopener">Stacks Magazine</a></figcaption>
+  </figure>
+  <figure>
+    <img src="photos/filmcarroad.jpeg" alt="Highway 1, California" loading="lazy">
+    <figcaption>Traffic winds through the trees on Highway 1 near Mount Tamalpais, California, 2022. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/salvage-cat.jpg" alt="A black cat sits on a weight bench amid shelves of tiles, fire extinguishers and scrap in a salvage yard." loading="lazy">
+    <figcaption>A cat sits on a weight bench at a salvage store in Oakland, 2025. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/magazines.jpeg" alt="Magazines" loading="lazy">
+    <figcaption>Magazines pile up at a salvage store in Oakland, 2025. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/salvage-books.jpg" alt="Six copies of the book Vietnam Verdict fill a metal shelf beside a wall covered in graffiti tags." loading="lazy">
+    <figcaption>Copies of <i>Vietnam Verdict</i> fill a shelf beside a graffiti-covered wall at a salvage store in Oakland, 2025. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/salvage-interior.jpg" alt="Graffiti tags cover the doors and windows of a cluttered room with a lamp, shelves and a fire extinguisher." loading="lazy">
+    <figcaption>Graffiti covers doors and windows inside a salvage store in Oakland, 2025. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <a href="https://www.dailycal.org/news/city/transit/sold-out-bart-prom-gets-bay-area-moving/article_91292391-e1e9-4935-b9ee-0299653be2cb.html" target="_blank" rel="noopener"><img src="photos/bart-prom-2.jpg" alt="BART Prom attendees" loading="lazy"></a>
+    <figcaption>Attendees dance at BART Prom at Rockridge station in Oakland, June 2026. · <a href="https://www.dailycal.org/news/city/transit/sold-out-bart-prom-gets-bay-area-moving/article_91292391-e1e9-4935-b9ee-0299653be2cb.html" target="_blank" rel="noopener">The Daily Californian</a></figcaption>
+  </figure>
+  <figure>
+    <a href="https://www.dailycal.org/news/city/transit/sold-out-bart-prom-gets-bay-area-moving/article_91292391-e1e9-4935-b9ee-0299653be2cb.html" target="_blank" rel="noopener"><img src="photos/bart-prom-3.jpg" alt="BART Prom attendees" loading="lazy"></a>
+    <figcaption>A couple waves as they exit BART during BART Prom at Rockridge station in Oakland, June 2026. · <a href="https://www.dailycal.org/news/city/transit/sold-out-bart-prom-gets-bay-area-moving/article_91292391-e1e9-4935-b9ee-0299653be2cb.html" target="_blank" rel="noopener">The Daily Californian</a></figcaption>
+  </figure>
+  <figure>
+    <img src="photos/marketst.jpeg" alt="Market Street, San Francisco" loading="lazy">
+    <figcaption>Market Street from the Castro to the Ferry Building, seen from Twin Peaks in San Francisco, 2022. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/goldengate.jpeg" alt="Golden Gate Bridge, San Francisco" loading="lazy">
+    <figcaption>The Golden Gate Bridge, San Francisco, 2022. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/goldengate-schooner.jpg" alt="A schooner flying U.S. and California flags sails beneath a tower of the Golden Gate Bridge." loading="lazy">
+    <figcaption>A schooner sails beneath the Golden Gate Bridge, San Francisco, 2022. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/sfShip.jpeg" alt="Ship in Aquatic Cove, San Francisco" loading="lazy">
+    <figcaption>The Balclutha docked at Hyde Street Pier, San Francisco, 2022. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/sfsuit.jpeg" alt="San Francisco" loading="lazy">
+    <figcaption>A pedestrian in a pink suit walks past an auto body shop in the Mission District, San Francisco, 2022. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/web/manhattan-bridge.jpg" alt="Pedestrians cross a Chinatown street seen from the dark underside of the Manhattan Bridge." loading="lazy">
+    <figcaption>Pedestrians cross a street in Chinatown, seen from under the Manhattan Bridge, New York, 2025. · Personal work, 35mm film</figcaption>
+  </figure>
+  <figure>
+    <img src="photos/twinpeaks.jpeg" alt="Twin Peaks, San Francisco" loading="lazy">
+    <figcaption>Skateboarders on Twin Peaks, San Francisco, 2022. · Personal work, 35mm film</figcaption>
+  </figure>
+</div>
+
+<p class="tagline" style="margin-top:3rem"><a href="index.html">← Luca Vicisano</a></p>
+
+</main>
+<script>
+  document.getElementById('gate').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.getElementById('pw').value === 'photo') {
+      sessionStorage.setItem('photo-ok', '1');
+      document.documentElement.classList.remove('locked');
+    } else {
+      document.getElementById('err').textContent = 'Incorrect password.';
+    }
+  });
+</script>
+</body>
+</html>

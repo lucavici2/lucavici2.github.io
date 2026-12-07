@@ -58,7 +58,7 @@
   a:hover { text-decoration: underline; }
   .tagline { color: var(--muted); margin: 0 0 1.2rem; font-style: italic; }
   .contact { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: .88rem; }
-  .contact a + a::before { content: "·"; color: var(--muted); margin: 0 .5em; }
+  .contact .sep { color: var(--muted); margin: 0 .5em; }
   ol, ul { padding-left: 1.3rem; margin: .4rem 0; }
   li { margin: 0 0 .85rem; }
   .meta {
@@ -99,7 +99,7 @@
 <h1>Luca Vicisano</h1>
 <p class="tagline">Data reporter and editor, The Daily Californian</p>
 <p class="contact">
-  <a href="mailto:lucavicisano@berkeley.edu">lucavicisano@berkeley.edu</a><a href="mailto:lvicisano@dailycal.org">lvicisano@dailycal.org</a><a href="https://github.com/lucavici2" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/luca-vicisano-b332a8326/" target="_blank" rel="noopener">LinkedIn</a><a href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+  <a href="mailto:lucavicisano@berkeley.edu">lucavicisano@berkeley.edu</a><span class="sep">·</span><a href="mailto:lvicisano@dailycal.org">lvicisano@dailycal.org</a><span class="sep">·</span><a href="https://github.com/lucavici2" target="_blank" rel="noopener">GitHub</a><span class="sep">·</span><a href="https://www.linkedin.com/in/luca-vicisano-b332a8326/" target="_blank" rel="noopener">LinkedIn</a><span class="sep">·</span><a href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a><span class="sep">·</span><a href="photography.html">Photography</a>
 </p>
 
 <p>I report investigative stories using data: public records, scraped websites, leaked lists, etc. I chase stories hidden within data in plain sight.</p>
@@ -133,6 +133,11 @@
     <span class="role"><b>My role:</b> reported and wrote.</span>
   </li>
   <li>
+    <a href="https://stacksmagazine.org/issues/february-2026/dropouts/" target="_blank" rel="noopener">At Berkeley, dropping out is the new graduating</a>
+    <span class="meta">Stacks Magazine · February 2026 · with Arfa Momin</span>
+    <span class="role"><b>My role:</b> reported and wrote alongside Arfa Momin.</span>
+  </li>
+  <li>
     <a href="https://data.dailycal.org/2026-04-16-bug-bodycam" target="_blank" rel="noopener">Body camera footage reveals confrontation between UCPD and protesters ahead of Turning Point spectacle</a>
     <span class="meta">The Daily Californian · April 2026 · contributor</span>
     <span class="role"><b>My role:</b> pushed for the public records request that produced the footage, found and interviewed the legal experts quoted, and managed the reporting closely.</span>
@@ -150,6 +155,7 @@
     <span class="meta">The Daily Californian · June 2026</span>
   </li>
 </ol>
+<p><a href="photography.html">See more photography →</a></p>
 
 <h2>Tools</h2>
 <p>Python (pandas), R, SQL, Git, Google Apps Script, JavaScript. Scraping and reverse-engineering the APIs behind public portals (REST, GraphQL). California Public Records Act requests, FOIAs; 40+ filed or directed. Datawrapper, Leaflet; learning D3, Svelte and QGIS. Econometrics coursework (OLS, difference-in-differences, IV, RDD). Spanish (B2–C1), basic Italian.</p>
